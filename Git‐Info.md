@@ -1,1 +1,3 @@
--
+### [Hvordan bruke issues mer effektivt (Lynkurs)](https://drive.google.com/file/d/1ThdTatfpEsUtFZQrytBtFD2J32xdiJs5/view?usp=drive_link)
+### [Hvordan skrive gode Git-commits (Lynkurs)](https://docs.google.com/presentation/d/1J3sLjfJffd5F_7nl94kdKLjOM5angsz6/edit?usp=sharing&ouid=109126128926848404412&rtpof=true&sd=true)
+### [Viktigheten av en god README.md (Lynkurs)](https://drive.google.com/file/d/1obErzvxBu6-2QEPAuEchSb6mcNqOSppO/view?usp=drive_link)
