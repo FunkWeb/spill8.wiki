@@ -3,6 +3,7 @@ Vi kommer til å ta ibruk standard navnekonvensjoner for Godot.
 | Type         | Konvensjon    | Eksempel                  |
 | ------------ | :-----------: | ------------------------- |
 | Filnavn      | snake_case    | yaml_parser.gd            |
+| Mappenavn    | snake_case    | rot_mappe/greie/          |
 | Klassenavn   | PascalCase    | class_name YAMLParser     |
 | Nodenavn     | PascalCase    | Camera3D, Player          |
 | Funksjoner   | snake_case    | func load_level():        |
