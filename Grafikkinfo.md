@@ -5,7 +5,7 @@
 | --- | --- | --- |
 | Sprites & Tiles | 16px x 16px | Karakterer og objekter |
 | Portretter | 48px x 48px |  |
-| Skjermoppløsning | 427px x 240px | Endres kanskje senere |
+| Skjermoppløsning | 427px x 240px | Endres kanskje senere, men ikke mye |
 
 - Fulle bakgrunner kan være større, men merk hvor mye som er synlig om gangen (skjermoppløsning) 
 - Ekstra store objekter kan til nød være større
