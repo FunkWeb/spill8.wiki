@@ -1,0 +1,1 @@
+Mappestrukturen vi bruker er noe lik, men ikke identisk til, [denne](https://pythonforengineers.com/blog/how-to-structure-your-godot-project-so-you-dont-get-confused/index.html). Dette blogginlegget har gode tips for strukturering både for mappestrukturen og innad i spillobjekter (scener/noder).
