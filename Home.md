@@ -6,11 +6,11 @@ I denne wikien vil du finne prosjektinformasjon, nyttige lenker til dokumentasjo
 ### [Grafikkinfo](https://github.com/FunkWeb/spill8/wiki/Grafikkinfo)
 ### [Mappestruktur](https://github.com/FunkWeb/spill8/wiki/Mappestruktur)
 ### [Stilguide](https://github.com/FunkWeb/spill8/wiki/Stilguide)
+### [Godot-Tips*](https://github.com/FunkWeb/spill8/wiki/Godot%E2%80%90Tips)
 
 ***
 
-### [Godot-Tips*](https://github.com/FunkWeb/spill8/wiki/Godot%E2%80%90Tips)
 ### [Nyttige Lenker*](https://github.com/FunkWeb/spill8/wiki/Nyttige-Lenker)
 ### [Prosjektinfo*](https://github.com/FunkWeb/spill8/wiki/Prosjektinfo)
 
-*_Under konstruksjon_
+Dette er et levende dokument, nye lenker og informasjon kan legges til her etter hvert.
